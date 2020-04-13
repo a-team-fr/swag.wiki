@@ -12,8 +12,8 @@ Just good enough to show to experienced (and imaginative) developers what s🤘a
 * [x] limited set of Elements
 * [x] several display modes
 * [x] publish to github
-* [ ] landing page swagsoftware.net (Work in progress but I am getting lost with WordPress :-) )
-* [ ] released with binaries for MacOs, Windows, GNU Linux (to be tested without Qt sdk installed) - would be nice to automate releases with GitHub actions if that is possible (help needed)
+* [x] 
+* [x] standalone binaries (containing Qt libs) for MacOs, Windows, GNU Linux. IC set up for automatic generation for every tag.
 
 ### Version 0.1
 **Target :**  A workable solution but for a limited use : create presentation.
