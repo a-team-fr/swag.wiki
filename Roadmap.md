@@ -12,7 +12,7 @@ Just good enough to show to experienced (and imaginative) developers what s🤘a
 * [x] limited set of Elements
 * [x] several display modes
 * [x] publish to github
-* [x] 
+* [x] swagsoftware.net
 * [x] standalone binaries (containing Qt libs) for MacOs, Windows, GNU Linux. IC set up for automatic generation for every tag.
 
 ### Version 0.1
