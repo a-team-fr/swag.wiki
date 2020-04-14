@@ -10,5 +10,6 @@
 * Dataviz
 * Video or camera
 * Entity 3D : show a 3D mesh
-* PDF : a pdf reader based on pdf.js
+* PDF : a pdf reader based on pdf.js  
+
 One can find an example of using these elements with the "Gallery" s🤘ag.
