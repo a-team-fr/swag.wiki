@@ -1,9 +1,8 @@
 ## Roadmap
-The project is driven using kanban.
-Its comprehensive roadmap is visible [(here)]( https://kanboard.a-team.fr/?controller=BoardViewController&action=readonly&token=c735ac4810eaf0cb8b1d34b76d0f9d91bb142c640e4682f5271861dc4d7d)
-The following is an overview of the roadmap and the current status.
+The project is driven using kanban.  
+The following is an overview of the roadmap and the current status (more details are available from the related project pages).
 
-### Version 0.0.1 (expected in April 2020)
+### [Version 0.0.1 (expected in April 2020)](https://github.com/a-team-fr/swag/projects/1)
 **Target :** A draft with a limited feature set, incomplete and buggy.
 Just good enough to show to experienced (and imaginative) developers what s🤘ag could become.
 
@@ -15,7 +14,7 @@ Just good enough to show to experienced (and imaginative) developers what s🤘a
 * [x] swagsoftware.net
 * [x] standalone binaries (containing Qt libs) for MacOs, Windows, GNU Linux. IC set up for automatic generation for every tag.
 
-### Version 0.1
+### [Version 0.1](https://github.com/a-team-fr/swag/projects/2)
 **Target :**  A workable solution but for a limited use : create presentation.
 
 **Key features :**
