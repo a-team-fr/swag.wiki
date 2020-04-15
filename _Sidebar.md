@@ -1,0 +1,11 @@
+# swag
+* [Purpose and history](https://github.com/a-team-fr/swag/wiki)
+* [Installation](https://github.com/a-team-fr/swag/installation)
+* [Quick start](https://github.com/a-team-fr/swag/Quick-start)
+* [Roadmap](https://github.com/a-team-fr/swag/Roadmap)
+* [Toolbox](https://github.com/a-team-fr/swag/Toolbox)
+* [FAQ](https://faq.swagsoftware.net/)
+* [Contributing](https://github.com/a-team-fr/swag/wiki/Contributing)
+  * [Code of conduct](https://github.com/a-team-fr/swag/blob/master/CODE_OF_CONDUCT.md)
+  * [Chat with us](https://framateam.org/swagsoftware)
+  * [Doxygen](https://a-team-fr.github.io/swag/html)
