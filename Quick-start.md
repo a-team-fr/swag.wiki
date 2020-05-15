@@ -1,7 +1,6 @@
 ## How it works ?
 ![Welcome](https://user-images.githubusercontent.com/9682519/78081693-70f91880-73b1-11ea-8cb0-c1d27468816b.png)  
 From the welcome page, one can either create a new s🤘ag or open and existing one.  
-A s🤘ag is currently handled as directory so you will need to select the parent folder of the s🤘ag content ( this might change in a near future).
 
 ![SlideThumbnails](https://user-images.githubusercontent.com/9682519/78081707-7bb3ad80-73b1-11ea-9567-9df20ddebe70.png)
 When a s🤘ag is opened, it is possible to create a new slide or clone an existing one from the drawer menu.  
